@@ -1,30 +1,75 @@
-# Hi, I'm Rufaidah Aiman 👋
+<div align="center">
 
-I build AI-native tools that make design and creativity more accessible.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Rufaidah+Aiman+%F0%9F%91%8B;I+build+AI-native+design+tools;React+%2B+FastAPI+%2B+LLMs" alt="Typing SVG" />
 
-## 🔭 Featured project
+<br/>
 
-**[ai-figma](https://github.com/Rufaidahaiman/ai-figma)** — An AI-native UI/UX design assistant that turns natural-language ideas into editable interface designs using RAG and LLMs.
+<a href="https://github.com/Rufaidahaiman"><img src="https://img.shields.io/badge/GitHub-Rufaidahaiman-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-## 🛠️ Tech I work with
+<br/><br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<img src="https://img.shields.io/badge/Focus-AI%20%2B%20Design-6C63FF?style=flat-square" alt="Focus"/>
+<img src="https://img.shields.io/badge/Building-ai--figma-0EA5E9?style=flat-square" alt="Building"/>
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-22C55E?style=flat-square" alt="Open to collaboration"/>
 
-I'm especially interested in **LLMs, RAG pipelines, and AI-assisted product design**.
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rufaidahaiman&show_icons=true&hide_title=true&theme=default" alt="Rufaidahaiman's GitHub stats" />
-</p>
-
-## 📫 Find me
-
-- GitHub: [@Rufaidahaiman](https://github.com/Rufaidahaiman)
+</div>
 
 ---
 
-<p align="center"><em>Always building something new.</em></p>
+### ⚡ About me
+
+I build **AI-native tools that turn ideas into interfaces**. My focus is where **LLMs, retrieval, and product design** meet — making design tooling feel conversational and immediate.
+
+- 🔭 Currently building **[ai-figma](https://github.com/Rufaidahaiman/ai-figma)** — natural language → editable UI designs
+- 🧠 Exploring **RAG pipelines, structured LLM output, and AI-assisted UX**
+- 🎨 Interested in **design systems, human–AI interaction, and creative tooling**
+- 🤝 Open to collaboration on **AI + design** projects
+
+---
+
+### 🛠️ Tech arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,js,python,fastapi,html,css,vite,git,github,vscode,figma&theme=dark" alt="Tech stack" />
+
+</div>
+
+---
+
+### 🚀 Featured project
+
+| 🏆 Project | 🛠️ Stack | 📝 What it does |
+| :--- | :--- | :--- |
+| **[ai-figma](https://github.com/Rufaidahaiman/ai-figma)** | React 19 · Vite · FastAPI · Groq | Turns natural-language prompts into structured, editable UI layouts. Pydantic models define the UI schema, the LLM generates elements, and the result renders live in the browser. |
+
+---
+
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rufaidahaiman&show_icons=true&hide_title=true&include_all_commits=true&theme=default" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rufaidahaiman&layout=compact&theme=default" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Rufaidahaiman&theme=default&hide_border=true" alt="GitHub streak" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Rufaidahaiman&style=flat-square&color=6C63FF" alt="Profile views" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's connect
+
+<a href="https://github.com/Rufaidahaiman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<sub>Always building something new.</sub>
+
+</div>
