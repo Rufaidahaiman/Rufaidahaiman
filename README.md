@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Rufaidah+Aiman+%F0%9F%91%8B;I+build+AI-native+design+tools;React+%2B+FastAPI+%2B+LLMs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FE428E&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Rufaidah+Aiman+%F0%9F%91%8B;I+build+AI-native+design+tools;React+%2B+FastAPI+%2B+LLMs" alt="Typing SVG" />
 
 <br/>
 
@@ -8,9 +8,9 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Focus-AI%20%2B%20Design-6C63FF?style=flat-square" alt="Focus"/>
-<img src="https://img.shields.io/badge/Building-ai--figma-0EA5E9?style=flat-square" alt="Building"/>
-<img src="https://img.shields.io/badge/Open%20to-Collaboration-22C55E?style=flat-square" alt="Open to collaboration"/>
+<img src="https://img.shields.io/badge/Focus-AI%20%2B%20Design-FE428E?style=flat-square" alt="Focus"/>
+<img src="https://img.shields.io/badge/Building-ai--figma-AE81FF?style=flat-square" alt="Building"/>
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-14B8A6?style=flat-square" alt="Open to collaboration"/>
 
 </div>
 
@@ -49,15 +49,15 @@ I build **AI-native tools that turn ideas into interfaces**. My focus is where *
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rufaidahaiman&theme=github_dark" alt="GitHub profile summary" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rufaidahaiman&theme=radical" alt="GitHub profile summary" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Rufaidahaiman&theme=github-dark&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Rufaidahaiman&hide_border=true&background=141321&stroke=FE428E&ring=FE428E&fire=FE428E&currStreakNum=F8D847&sideNums=FE428E&currStreakLabel=F8D847&sideLabels=FE428E&dates=A9FEF7&excludeDaysLabel=A9FEF7" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rufaidahaiman&style=flat-square&color=6C63FF" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Rufaidahaiman&style=flat-square&color=FE428E" alt="Profile views" />
 
 </div>
 
