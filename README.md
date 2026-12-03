@@ -45,6 +45,28 @@ I build **AI-native tools that turn ideas into interfaces**. My focus is where *
 
 ---
 
+### 🎓 Certifications & training
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/d8077be6-bbdb-4cf4-b791-f910ce2a5db9" title="AWS Academy Graduate – Data Engineering – Training Badge">
+  <img src="assets/aws-academy-data-engineering.png" width="150" alt="AWS Academy Data Engineering – Trained" />
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/d730304c-6ecf-4137-9d9e-770aca397ef1" title="AWS Academy Graduate – Cloud Foundations – Training Badge">
+  <img src="assets/aws-academy-cloud-foundations.png" width="150" alt="AWS Academy Cloud Foundations – Trained" />
+</a>
+
+<br/><br/>
+
+**AWS Academy — Data Engineering** &nbsp;·&nbsp; **AWS Academy — Cloud Foundations**
+
+<sub>AWS Training &amp; Certification · verified on Credly</sub>
+
+</div>
+
+---
+
 ### 📊 GitHub stats
 
 <div align="center">
