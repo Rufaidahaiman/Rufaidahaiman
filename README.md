@@ -49,8 +49,12 @@ I build **AI-native tools that turn ideas into interfaces**. My focus is where *
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rufaidahaiman&show_icons=true&hide_title=true&include_all_commits=true&theme=default" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rufaidahaiman&layout=compact&theme=default" alt="Top languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rufaidahaiman&theme=default" alt="GitHub profile summary" />
+
+<br/><br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rufaidahaiman&theme=default" alt="Repos per language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rufaidahaiman&theme=default" alt="Most commit language" />
 
 <br/><br/>
 
